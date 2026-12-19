@@ -1,0 +1,12 @@
+# leon-brandt-60 local ignores (a50c10)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+*.log
+.coverage
